@@ -1,0 +1,225 @@
+[0m11:53:27.770517 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000220478F2120>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022047612870>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000220472F7EF0>]}
+
+
+============================== 11:53:28.323410 | 6bfc8d4a-625f-4fae-a6f8-6889ced427bf ==============================
+[0m11:53:28.323410 [info ] [MainThread]: Running with dbt=1.10.15
+[0m11:53:28.326236 [debug] [MainThread]: running dbt with arguments {'use_colors': 'True', 'printer_width': '80', 'write_json': 'True', 'profiles_dir': 'C:\\Users\\user\\.dbt', 'log_format': 'default', 'warn_error': 'None', 'static_parser': 'True', 'partial_parse': 'True', 'log_path': 'logs', 'send_anonymous_usage_stats': 'True', 'indirect_selection': 'eager', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'fail_fast': 'False', 'use_experimental_parser': 'False', 'version_check': 'True', 'quiet': 'False', 'introspect': 'True', 'empty': 'None', 'log_cache_events': 'False', 'debug': 'False', 'no_print': 'None', 'invocation_command': 'dbt init medadvantage_raf_engine', 'cache_selected_only': 'False', 'target_path': 'None'}
+[0m11:53:29.761750 [info ] [MainThread]: Creating dbt configuration folder at C:\Users\user\.dbt
+[0m11:53:29.800685 [debug] [MainThread]: Starter project path: C:\Users\user\MedAdvantage_RAF_Project\.venv\Lib\site-packages\dbt\include\starter_project
+[0m11:53:29.907250 [info ] [MainThread]: 
+Your new dbt project "medadvantage_raf_engine" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m11:53:29.909780 [info ] [MainThread]: Setting up your profile.
+[0m11:56:35.267391 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022CA3BB63C0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022C9FEB56D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022CA3D72060>]}
+
+
+============================== 11:56:35.292007 | 9dce9e6d-2ee4-4f5f-a06f-ffa4034a8bed ==============================
+[0m11:56:35.292007 [info ] [MainThread]: Running with dbt=1.10.15
+[0m11:56:35.294117 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'use_colors': 'True', 'write_json': 'True', 'no_print': 'None', 'log_format': 'default', 'warn_error': 'None', 'static_parser': 'True', 'fail_fast': 'False', 'indirect_selection': 'eager', 'send_anonymous_usage_stats': 'True', 'log_path': 'logs', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'partial_parse': 'True', 'use_experimental_parser': 'False', 'version_check': 'True', 'quiet': 'False', 'introspect': 'True', 'empty': 'None', 'log_cache_events': 'False', 'debug': 'False', 'profiles_dir': 'C:\\Users\\user\\.dbt', 'invocation_command': 'dbt init medadvantage_raf_engine', 'cache_selected_only': 'False', 'target_path': 'None'}
+[0m11:56:35.393456 [info ] [MainThread]: A project called medadvantage_raf_engine already exists here.
+[0m11:56:35.396516 [debug] [MainThread]: Command `dbt init` succeeded at 11:56:35.395989 after 0.78 seconds
+[0m11:56:35.397538 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022CA37FF650>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022CA37FE300>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022CA37FD3D0>]}
+[0m11:56:35.398715 [debug] [MainThread]: Flushing usage events
+[0m11:56:38.115075 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m11:58:31.738894 [info ] [MainThread]: Profile medadvantage_raf_engine written to C:\Users\user\.dbt\profiles.yml using target's profile_template.yml and your supplied values. Run 'dbt debug' to validate the connection.
+[0m11:58:31.742215 [debug] [MainThread]: Command `dbt init` succeeded at 11:58:31.742215 after 304.62 seconds
+[0m11:58:31.742738 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022047DEC0B0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022047D923F0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022047E31430>]}
+[0m11:58:31.743762 [debug] [MainThread]: Flushing usage events
+[0m11:58:33.545102 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m11:58:55.202286 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002576D421CA0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002576A5C83B0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002576D630620>]}
+
+
+============================== 11:58:55.218267 | 7c306329-f5b0-4e19-8260-cc4fe4997420 ==============================
+[0m11:58:55.218267 [info ] [MainThread]: Running with dbt=1.10.15
+[0m11:58:55.220623 [debug] [MainThread]: running dbt with arguments {'use_colors': 'True', 'profiles_dir': 'C:\\Users\\user\\.dbt', 'write_json': 'True', 'no_print': 'None', 'cache_selected_only': 'False', 'warn_error': 'None', 'log_path': 'logs', 'fail_fast': 'False', 'static_parser': 'True', 'send_anonymous_usage_stats': 'True', 'indirect_selection': 'eager', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'partial_parse': 'True', 'version_check': 'True', 'use_experimental_parser': 'False', 'quiet': 'False', 'introspect': 'True', 'empty': 'None', 'log_cache_events': 'False', 'debug': 'False', 'log_format': 'default', 'invocation_command': 'dbt debug', 'printer_width': '80', 'target_path': 'None'}
+[0m11:58:55.376104 [info ] [MainThread]: dbt version: 1.10.15
+[0m11:58:55.377103 [info ] [MainThread]: python version: 3.12.11
+[0m11:58:55.379305 [info ] [MainThread]: python path: C:\Users\user\MedAdvantage_RAF_Project\.venv\Scripts\python.exe
+[0m11:58:55.379819 [info ] [MainThread]: os info: Windows-11-10.0.22621-SP0
+[0m11:58:55.547551 [info ] [MainThread]: Using profiles dir at C:\Users\user\.dbt
+[0m11:58:55.550174 [info ] [MainThread]: Using profiles.yml file at C:\Users\user\.dbt\profiles.yml
+[0m11:58:55.551175 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\user\MedAdvantage_RAF_Project\dbt_project.yml
+[0m11:58:55.554133 [info ] [MainThread]: adapter type: postgres
+[0m11:58:55.555170 [info ] [MainThread]: adapter version: 1.9.1
+[0m11:58:55.556177 [info ] [MainThread]: Configuration:
+[0m11:58:55.557183 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m11:58:55.558127 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m11:58:55.559822 [info ] [MainThread]: Required dependencies:
+[0m11:58:55.560755 [debug] [MainThread]: Executing "git --help"
+[0m11:58:55.641943 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Reset current HEAD to the specified state\n   switch     Switch branches\n   tag        Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m11:58:55.642954 [debug] [MainThread]: STDERR: "b''"
+[0m11:58:55.644113 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m11:58:55.645113 [info ] [MainThread]: Connection:
+[0m11:58:55.646113 [info ] [MainThread]:   host: localhost
+[0m11:58:55.647113 [info ] [MainThread]:   port: 5432
+[0m11:58:55.649113 [info ] [MainThread]:   user: postgres
+[0m11:58:55.650112 [info ] [MainThread]:   database: medadvantage
+[0m11:58:55.651112 [info ] [MainThread]:   schema: analytics
+[0m11:58:55.652112 [info ] [MainThread]:   connect_timeout: 10
+[0m11:58:55.653111 [info ] [MainThread]:   role: None
+[0m11:58:55.653638 [info ] [MainThread]:   search_path: None
+[0m11:58:55.654666 [info ] [MainThread]:   keepalives_idle: 0
+[0m11:58:55.655663 [info ] [MainThread]:   sslmode: None
+[0m11:58:55.656664 [info ] [MainThread]:   sslcert: None
+[0m11:58:55.657663 [info ] [MainThread]:   sslkey: None
+[0m11:58:55.658663 [info ] [MainThread]:   sslrootcert: None
+[0m11:58:55.659664 [info ] [MainThread]:   application_name: dbt
+[0m11:58:55.660664 [info ] [MainThread]:   retries: 1
+[0m11:58:55.661663 [info ] [MainThread]: Registered adapter: postgres=1.9.1
+[0m11:58:56.663940 [debug] [MainThread]: Acquiring new postgres connection 'debug'
+[0m11:59:05.856536 [debug] [MainThread]: Using postgres connection "debug"
+[0m11:59:05.858528 [debug] [MainThread]: On debug: select 1 as id
+[0m11:59:05.859527 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m11:59:05.984104 [debug] [MainThread]: Postgres adapter: Got a retryable error when attempting to open a postgres connection.
+1 attempts remaining. Retrying in 0 seconds.
+Error:
+connection to server at "localhost" (::1), port 5432 failed: FATAL:  password authentication failed for user "postgres"
+
+[0m11:59:06.078788 [debug] [MainThread]: Postgres adapter: Error running SQL: select 1 as id
+[0m11:59:06.079830 [debug] [MainThread]: Postgres adapter: Rolling back transaction.
+[0m11:59:06.080820 [debug] [MainThread]: On debug: No close available on handle
+[0m11:59:06.082846 [info ] [MainThread]:   Connection test: [[31mERROR[0m]
+
+[0m11:59:06.083811 [info ] [MainThread]: [31m2 checks failed:[0m
+[0m11:59:06.085922 [info ] [MainThread]: Project loading failed for the following reason:
+ project path <C:\Users\user\MedAdvantage_RAF_Project\dbt_project.yml> not found
+
+[0m11:59:06.086952 [info ] [MainThread]: dbt was unable to connect to the specified database.
+The database returned the following error:
+
+  >Database Error
+  connection to server at "localhost" (::1), port 5432 failed: FATAL:  password authentication failed for user "postgres"
+  
+
+Check your database credentials and try again. For more information, visit:
+https://docs.getdbt.com/docs/configure-your-profile
+
+
+[0m11:59:06.090282 [debug] [MainThread]: Command `dbt debug` failed at 11:59:06.089219 after 11.35 seconds
+[0m11:59:06.090282 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m11:59:06.092246 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002576AE9BB00>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002576DD21BB0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002576DF6EBA0>]}
+[0m11:59:06.093287 [debug] [MainThread]: Flushing usage events
+[0m11:59:07.859650 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m12:00:42.196066 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000270DB7F56D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000270DF58B6E0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000270DEFAB140>]}
+
+
+============================== 12:00:42.206821 | 79d34421-ed06-473d-ae18-e39d6322107c ==============================
+[0m12:00:42.206821 [info ] [MainThread]: Running with dbt=1.10.15
+[0m12:00:42.207810 [debug] [MainThread]: running dbt with arguments {'use_colors': 'True', 'log_format': 'default', 'write_json': 'True', 'no_print': 'None', 'printer_width': '80', 'warn_error': 'None', 'log_path': 'logs', 'fail_fast': 'False', 'indirect_selection': 'eager', 'send_anonymous_usage_stats': 'True', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'partial_parse': 'True', 'version_check': 'True', 'use_experimental_parser': 'False', 'quiet': 'False', 'introspect': 'True', 'empty': 'None', 'log_cache_events': 'False', 'debug': 'False', 'profiles_dir': 'C:\\Users\\user\\.dbt', 'invocation_command': 'dbt init medadvantage_raf_engine', 'cache_selected_only': 'False', 'target_path': 'None'}
+[0m12:00:42.265920 [info ] [MainThread]: A project called medadvantage_raf_engine already exists here.
+[0m12:00:42.269430 [debug] [MainThread]: Command `dbt init` succeeded at 12:00:42.268411 after 0.33 seconds
+[0m12:00:42.271428 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000270DEA97020>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000270DEA97230>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000270DF86DFA0>]}
+[0m12:00:42.272427 [debug] [MainThread]: Flushing usage events
+[0m12:00:44.858524 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m12:09:21.495745 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000246F280BB30>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000246F54B8A40>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000246F27383E0>]}
+
+
+============================== 12:09:21.515140 | ca76e05f-0628-4602-bd15-f220dc1596ff ==============================
+[0m12:09:21.515140 [info ] [MainThread]: Running with dbt=1.10.15
+[0m12:09:21.518242 [debug] [MainThread]: running dbt with arguments {'write_json': 'True', 'log_format': 'default', 'invocation_command': 'dbt init medadvantage_raf_engine', 'profiles_dir': 'C:\\Users\\user\\.dbt', 'printer_width': '80', 'warn_error': 'None', 'log_path': 'logs', 'fail_fast': 'False', 'static_parser': 'True', 'send_anonymous_usage_stats': 'True', 'indirect_selection': 'eager', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'partial_parse': 'True', 'use_experimental_parser': 'False', 'version_check': 'True', 'quiet': 'False', 'introspect': 'True', 'empty': 'None', 'log_cache_events': 'False', 'debug': 'False', 'no_print': 'None', 'use_colors': 'True', 'cache_selected_only': 'False', 'target_path': 'None'}
+[0m12:09:21.599018 [info ] [MainThread]: A project called medadvantage_raf_engine already exists here.
+[0m12:09:21.602027 [debug] [MainThread]: Command `dbt init` succeeded at 12:09:21.602027 after 0.46 seconds
+[0m12:09:21.604030 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000246F4E1C3E0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000246F5A4AAE0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000246F27383E0>]}
+[0m12:09:21.606019 [debug] [MainThread]: Flushing usage events
+[0m12:09:23.392269 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m09:02:02.463951 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002C032F8F9E0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002C035EA8E00>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002C035BC14C0>]}
+
+
+============================== 09:02:02.526256 | 17c266c1-d622-4cca-9703-93e7d5de3703 ==============================
+[0m09:02:02.526256 [info ] [MainThread]: Running with dbt=1.10.15
+[0m09:02:02.529256 [debug] [MainThread]: running dbt with arguments {'write_json': 'True', 'cache_selected_only': 'False', 'invocation_command': 'dbt init medadvantage_raf_engine', 'log_format': 'default', 'no_print': 'None', 'warn_error': 'None', 'indirect_selection': 'eager', 'partial_parse': 'True', 'log_path': 'logs', 'send_anonymous_usage_stats': 'True', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'fail_fast': 'False', 'use_experimental_parser': 'False', 'version_check': 'True', 'quiet': 'False', 'introspect': 'True', 'empty': 'None', 'log_cache_events': 'False', 'debug': 'False', 'profiles_dir': 'C:\\Users\\user\\.dbt', 'use_colors': 'True', 'printer_width': '80', 'target_path': 'None'}
+[0m09:02:02.665404 [debug] [MainThread]: Starter project path: C:\Users\user\MedAdvantage_RAF_Project\.venv\Lib\site-packages\dbt\include\starter_project
+[0m09:02:02.770091 [info ] [MainThread]: 
+Your new dbt project "medadvantage_raf_engine" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m09:02:02.772122 [info ] [MainThread]: Setting up your profile.
+[0m09:03:24.896543 [info ] [MainThread]: Profile medadvantage_raf_engine written to C:\Users\user\.dbt\profiles.yml using target's profile_template.yml and your supplied values. Run 'dbt debug' to validate the connection.
+[0m09:03:24.899586 [debug] [MainThread]: Command `dbt init` succeeded at 09:03:24.898586 after 82.87 seconds
+[0m09:03:24.900586 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002C035DDFD70>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002C0361F2090>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002C032EB8200>]}
+[0m09:03:24.900586 [debug] [MainThread]: Flushing usage events
+[0m09:03:27.051758 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m09:03:41.181033 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001E4D5B963C0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001E4D510CB90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001E4D5CB3E60>]}
+
+
+============================== 09:03:41.195600 | 2564112d-c407-414d-9d7a-20b752aba44b ==============================
+[0m09:03:41.195600 [info ] [MainThread]: Running with dbt=1.10.15
+[0m09:03:41.196489 [debug] [MainThread]: running dbt with arguments {'write_json': 'True', 'use_colors': 'True', 'no_print': 'None', 'cache_selected_only': 'False', 'profiles_dir': 'C:\\Users\\user\\.dbt', 'warn_error': 'None', 'indirect_selection': 'eager', 'partial_parse': 'True', 'log_path': 'logs', 'send_anonymous_usage_stats': 'True', 'fail_fast': 'False', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'static_parser': 'True', 'version_check': 'True', 'use_experimental_parser': 'False', 'introspect': 'True', 'quiet': 'False', 'empty': 'None', 'log_cache_events': 'False', 'debug': 'False', 'log_format': 'default', 'invocation_command': 'dbt debug', 'printer_width': '80', 'target_path': 'None'}
+[0m09:03:41.323806 [info ] [MainThread]: dbt version: 1.10.15
+[0m09:03:41.325764 [info ] [MainThread]: python version: 3.12.11
+[0m09:03:41.327804 [info ] [MainThread]: python path: C:\Users\user\MedAdvantage_RAF_Project\.venv\Scripts\python.exe
+[0m09:03:41.328760 [info ] [MainThread]: os info: Windows-11-10.0.22621-SP0
+[0m09:03:41.541655 [info ] [MainThread]: Using profiles dir at C:\Users\user\.dbt
+[0m09:03:41.542652 [info ] [MainThread]: Using profiles.yml file at C:\Users\user\.dbt\profiles.yml
+[0m09:03:41.544676 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\user\MedAdvantage_RAF_Project\dbt_project.yml
+[0m09:03:41.548006 [info ] [MainThread]: adapter type: postgres
+[0m09:03:41.550009 [info ] [MainThread]: adapter version: 1.9.1
+[0m09:03:41.551011 [info ] [MainThread]: Configuration:
+[0m09:03:41.552019 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m09:03:41.553750 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m09:03:41.554856 [info ] [MainThread]: Required dependencies:
+[0m09:03:41.555972 [debug] [MainThread]: Executing "git --help"
+[0m09:03:41.653663 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Reset current HEAD to the specified state\n   switch     Switch branches\n   tag        Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m09:03:41.655716 [debug] [MainThread]: STDERR: "b''"
+[0m09:03:41.656715 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m09:03:41.656715 [info ] [MainThread]: Connection:
+[0m09:03:41.658286 [info ] [MainThread]:   host: localhost
+[0m09:03:41.659971 [info ] [MainThread]:   port: 5432
+[0m09:03:41.661084 [info ] [MainThread]:   user: postgres
+[0m09:03:41.662304 [info ] [MainThread]:   database: medadvantage
+[0m09:03:41.662304 [info ] [MainThread]:   schema: analytics
+[0m09:03:41.663723 [info ] [MainThread]:   connect_timeout: 10
+[0m09:03:41.664825 [info ] [MainThread]:   role: None
+[0m09:03:41.666325 [info ] [MainThread]:   search_path: None
+[0m09:03:41.667393 [info ] [MainThread]:   keepalives_idle: 0
+[0m09:03:41.668392 [info ] [MainThread]:   sslmode: None
+[0m09:03:41.668392 [info ] [MainThread]:   sslcert: None
+[0m09:03:41.670350 [info ] [MainThread]:   sslkey: None
+[0m09:03:41.670899 [info ] [MainThread]:   sslrootcert: None
+[0m09:03:41.672035 [info ] [MainThread]:   application_name: dbt
+[0m09:03:41.673025 [info ] [MainThread]:   retries: 1
+[0m09:03:41.674062 [info ] [MainThread]: Registered adapter: postgres=1.9.1
+[0m09:03:42.592350 [debug] [MainThread]: Acquiring new postgres connection 'debug'
+[0m09:03:50.919244 [debug] [MainThread]: Using postgres connection "debug"
+[0m09:03:50.920245 [debug] [MainThread]: On debug: select 1 as id
+[0m09:03:50.921245 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m09:03:51.074058 [debug] [MainThread]: SQL status: SELECT 1 in 0.153 seconds
+[0m09:03:51.076404 [debug] [MainThread]: On debug: Close
+[0m09:03:51.077421 [info ] [MainThread]:   Connection test: [[32mOK connection ok[0m]
+
+[0m09:03:51.079365 [info ] [MainThread]: [31m1 check failed:[0m
+[0m09:03:51.080364 [info ] [MainThread]: Project loading failed for the following reason:
+ project path <C:\Users\user\MedAdvantage_RAF_Project\dbt_project.yml> not found
+
+[0m09:03:51.083365 [debug] [MainThread]: Command `dbt debug` failed at 09:03:51.082366 after 10.22 seconds
+[0m09:03:51.084366 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m09:03:51.085372 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001E4D364A810>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001E4D5162B40>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001E4D51630E0>]}
+[0m09:03:51.086364 [debug] [MainThread]: Flushing usage events
+[0m09:03:52.791832 [debug] [MainThread]: An error was encountered while trying to flush usage events

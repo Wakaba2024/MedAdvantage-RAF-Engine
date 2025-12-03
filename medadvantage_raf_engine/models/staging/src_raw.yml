@@ -1,0 +1,15 @@
+version: 2
+
+sources:
+  - name: raw
+    schema: med_project
+    tables:
+      - name: raw_members
+      - name: raw_medical_claims
+      - name: raw_pharmacy_claims
+
+  - name: ref_data
+    schema: med_project
+    tables:
+      - name: icd_to_hcc
+      - name: ndc_to_rxhcc

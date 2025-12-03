@@ -1,0 +1,15 @@
+version: 2
+
+models:
+  - name: member_risk_scores
+    description: "Member-level risk scores per year using HCC and RxHCC mappings"
+    columns:
+      - name: member_id
+        tests:
+          - not_null
+      - name: service_year
+        tests:
+          - not_null
+      - name: risk_score
+        tests:
+          - not_null
